@@ -1,4 +1,4 @@
-/* 051 */
+/* 051a */
 /* hostex.js */
 
 if (!window.activeOverlayType) window.activeOverlayType = null;
@@ -16,7 +16,7 @@ function loadHostexScript() {
             return;
         }
         const script = document.createElement('script');
-        script.src = 'https://hostex.io/app/assets/js/hostex-widget.js?version=20260211115522';
+        script.src = 'https://hostex.io/app/assets/js/hostex-widget.js?version=1795816006946';
         script.type = 'module';
         script.onload = () => {
             window.hostexScriptLoaded = true;
@@ -40,7 +40,7 @@ function createHostexWidget() {
 
 // Hostex widget loader – premaknjeno iz index.html 049
 const HOSTEX_WIDGET_URL =
-    'https://hostex.io/app/assets/js/hostex-widget.js?version=20260211115522';
+    'https://hostex.io/app/assets/js/hostex-widget.js?version=1795816006946';
 
 let hostexWidgetLoadPromise = null;
 
