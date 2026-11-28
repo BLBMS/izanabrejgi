@@ -135,6 +135,11 @@ function hideHostexWidget() {
     }
 }
 
+// števec klikov na Reserve widget
+document.getElementById('reserve-open-widget').addEventListener('click', function() {
+  fetch('/__track-click?event=hostex_open');
+});
+
 // ESC KEY
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') hideHostexWidget();
